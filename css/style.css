@@ -1,0 +1,98 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+}.nav{
+   padding-block: 60px; 
+   background-color: #1E202B !important;
+}
+.content{
+    position: absolute ;
+    top: 29%;
+    right: 8%;
+}
+.branding-text span{
+    font-size: 10px;
+}
+.nav-container{
+display: flex !important;
+justify-content: space-between !important;
+}
+#search{
+    border: none;
+    background-color: #1E202B !important;
+
+}
+.background-card{
+    background-color: #3c4052;
+}
+section{
+    background-color: #1E202B;
+    height: 125vh;
+}
+.font-size
+{
+    font-size: 90px;
+    font-weight: 700;
+}
+.item-content{
+    background-color:#242630 ; 
+}
+#todayCondition{
+    color: rgb(47, 158, 185);
+}
+.image-icon img{
+    margin-right: 10px;
+    height: 20px;
+}
+.next-day{
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #3c4052 ;
+    color: white;
+}
+
+.temmp{
+    font-size: 30px;
+    font-weight: 500;
+}
+.temp-text{
+    font-weight: 300;
+}
+.date1, .date2{
+    color: white;
+}
+.date2{
+    background-color:#242630 ;
+}
+.date1{
+    background-color: #15161c;
+}
+.next-day1{
+    background-color: #191a21;
+}
+.row-position{
+    top: 50%;
+    right: 10%;
+    left: 10%;
+}
+.button{
+    position: absolute;
+    right: 5%;
+    bottom: 52%;
+    width: 70px;
+ height: 40px;
+    background-color: #009AD8;
+    border: 0;
+    color: white;
+    
+}
+
+.text-temp{
+    opacity: .5;
+}
+.next-condition
+{
+    color: rgb(47, 158, 185);
+
+}
